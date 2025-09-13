@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskSurvey</title>
+<style>
+/* ====== General ====== */
+* {margin:0; padding:0; box-sizing:border-box; font-family: 'Arial', sans-serif;}
+body {background:#f5f5f5; color:#333;}
+a {text-decoration:none;}
+button {cursor:pointer;}
+
+/* ====== Navbar ====== */
+nav {
+  display:flex; justify-content:space-between; align-items:center;
+  padding:15px 50px; background:#2c3e50;
+}
+nav .logo {color:#fff; font-size:24px; font-weight:bold;}
+nav ul {list-style:none; display:flex; gap:20px;}
+nav ul li a {color:#fff; padding:8px 15px; border-radius:5px; transition:0.3s;}
+nav ul li a:hover {background:#3498db;}
+
+/* ====== Hero ====== */
+.hero {
+  text-align:center; padding:100px 20px;
+  background: linear-gradient(to right, #3498db, #2ecc71); color:#fff;
+}
+.hero h1 {font-size:48px; margin-bottom:20px;}
+.hero p {font-size:20px; margin-bottom:30px;}
+.btn-primary {
+  padding:15px 30px; background:#e67e22; color:#fff; border-radius:10px; font-size:18px;
+}
+
+/* ====== Features ====== */
+.features {display:flex; justify-content:center; gap:30px; margin:50px 0;}
+.feature-card {background:#fff; padding:30px; border-radius:15px; width:250px; text-align:center; box-shadow:0 5px 15px rgba(0,0,0,0.1);}
+.feature-card h2 {margin-bottom:15px; color:#2c3e50;}
+
+/* ====== Footer ====== */
+footer {text-align:center; padding:20px; background:#2c3e50; color:#fff;}
+
+/* ====== Forms ====== */
+.form-container {
+  width:350px; margin:50px auto; background:#fff; padding:30px; border-radius:15px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1); text-align:center;
+}
+.form-container input {
+  width:100%; padding:12px; margin:10px 0; border-radius:8px; border:1px solid #ccc;
+}
+.form-container button {width:100%; padding:12px; background:#3498db; color:#fff; border:none; border-radius:8px;}
+.form-container button:hover {background:#2980b9;}
+
+/* ====== Dashboard ====== */
+.dashboard-hero {text-align:center; padding:50px; background:#2ecc71; color:#fff;}
+.quick-stats {display:flex; justify-content:center; gap:20px; margin:30px 0;}
+.stat-card {background:#fff; padding:20px; border-radius:10px; width:200px; text-align:center; box-shadow:0 5px 15px rgba(0,0,0,0.1);}
+
+/* ====== Tasks ====== */
+.task-list {max-width:900px; margin:30px auto; display:flex; flex-wrap:wrap; gap:20px; justify-content:center;}
+.task-card {background:#fff; padding:20px; border-radius:15px; width:250px; text-align:center; box-shadow:0 5px 15px rgba(0,0,0,0.1);}
+
+/* ====== Wallet ====== */
+.wallet-section {max-width:500px; margin:50px auto; background:#fff; padding:30px; border-radius:15px; box-shadow:0 5px 20px rgba(0,0,0,0.1);}
+
+/* ====== Admin ====== */
+.admin-dashboard {display:flex; justify-content:center; gap:20px; margin:30px 0;}
+.admin-card {background:#fff; padding:20px; border-radius:15px; width:250px; text-align:center; box-shadow:0 5px 15px rgba(0,0,0,0.1);}
+</style>
+</head>
+<body>
+
+<!-- ====== Navbar ====== -->
+<nav>
+    <div class="logo">TaskSurvey</div>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#tasks">Tasks</a></li>
+        <li><a href="#wallet">Wallet</a></li>
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#admin">Admin</a></li>
+    </ul>
+</nav>
+
+<!-- ====== Hero ====== -->
+<section id="home" class="hero">
+    <h1>Earn Money by Doing Simple Online Tasks</h1>
+    <p>Complete simple tasks and earn every day!</p>
+    <a href="#signup" class="btn-primary">Get Started</a>
+</section>
+
+<!-- ====== Features ====== -->
+<section class="features">
+    <div class="feature-card">
+        <h2>Daily Tasks</h2>
+        <p>Complete unlimited tasks every day.</p>
+    </div>
+    <div class="feature-card">
+        <h2>Instant Withdraw</h2>
+        <p>Withdraw directly to bKash or Nagad.</p>
+    </div>
+    <div class="feature-card">
+        <h2>User Friendly</h2>
+        <p>Easy and beautiful interface.</p>
+    </div>
+</section>
+
+<!-- ====== Signup/Login ====== -->
+<section id="signup" class="form-container">
+    <h2>Signup</h2>
+    <form id="signupForm">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit">Signup</button>
+    </form>
+    <p>Already have an account? <a href="#login">Login</a></p>
+</section>
+
+<section id="login" class="form-container">
+    <h2>Login</h2>
+    <form id="loginForm">
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+    </form>
+    <p>No account yet? <a href="#signup">Signup</a></p>
+</section>
+
+<!-- ====== Dashboard ====== -->
+<section id="dashboard" class="dashboard-hero">
+    <h1>Welcome, User!</h1>
+    <p>Check your earnings and tasks here.</p>
+</section>
+
+<section class="quick-stats">
+    <div class="stat-card">
+        <h3>Completed Tasks</h3>
+        <p>45</p>
+    </div>
+    <div class="stat-card">
+        <h3>Wallet Balance</h3>
+        <p>$120.50</p>
+    </div>
+    <div class="stat-card">
+        <h3>Pending Tasks</h3>
+        <p>10</p>
+    </div>
+</section>
+
+<!-- ====== Tasks ====== -->
+<section id="tasks" class="task-list">
+    <div class="task-card">
+        <h3>Survey Task 1</h3>
+        <p>Complete this survey and earn $5</p>
+        <button class="btn-primary">Start Task</button>
+    </div>
+    <div class="task-card">
+        <h3>Survey Task 2</h3>
+        <p>Complete this survey and earn $8</p>
+        <button class="btn-primary">Start Task</button>
+    </div>
+    <div class="task-card">
+        <h3>Survey Task 3</h3>
+        <p>Complete this survey and earn $3</p>
+        <button class="btn-primary">Start Task</button>
+    </div>
+</section>
+
+<!-- ====== Wallet ====== -->
+<section id="wallet" class="wallet-section">
+    <h2>Wallet</h2>
+    <p>Balance: $120.50</p>
+    <h3>Withdraw</h3>
+    <form id="withdrawForm">
+        <input type="text" placeholder="bKash/Nagad Number" required>
+        <input type="number" placeholder="Amount" required>
+        <button type="submit" class="btn-primary">Withdraw</button>
+    </form>
+</section>
+
+<!-- ====== Admin ====== -->
+<section id="admin" class="admin-dashboard">
+    <div class="admin-card">
+        <h3>Total Users</h3>
+        <p>1020</p>
+    </div>
+    <div class="admin-card">
+        <h3>Total Earnings</h3>
+        <p>$12,500</p>
+    </div>
+    <div class="admin-card">
+        <h3>Pending Tasks</h3>
+        <p>150</p>
+    </div>
+</section>
+
+<!-- ====== Footer ====== -->
+<footer>
+    <p>&copy; 2025 TaskSurvey. All rights reserved.</p>
+</footer>
+
+<script>
+// ====== JS Interactivity ======
+document.getElementById('signupForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    alert('Signup successful!');
+});
+document.getElementById('loginForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    alert('Login successful!');
+});
+document.getElementById('withdrawForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    alert('Withdraw request sent!');
+});
+</script>
+
+</body>
+</html>
